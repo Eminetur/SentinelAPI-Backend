@@ -37,7 +37,7 @@ A secure API management, security, and monitoring platform built with FastAPI.
 
 Clone the repository:
 
-    git clone <YOUR_BACKEND_REPOSITORY_URL>
+    git clone https://github.com/Eminetur/SentinelAPI-Backend.git
     cd SentinelAPI-Backend
 
 Create a virtual environment:
