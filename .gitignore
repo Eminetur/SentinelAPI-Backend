@@ -21,3 +21,10 @@ backups/
 .idea/
 .vscode/
 .git/
+
+# Test artifacts
+ci.db
+*.db
+.pytest_cache/
+.coverage
+htmlcov/
